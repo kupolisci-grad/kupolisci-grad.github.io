@@ -95,15 +95,24 @@
       if (g) g.push(e); else groups.push([e]);
     });
     return '<ul class="pcards">' + groups.map(function (g) {
-      var p = g[0].poster;
-      return '<li class="pcard' + (g.length > 1 ? " multi" : "") + '">' +
-        (p ? '<a class="pimg" href="' + esc(p) + '" data-zoom><img loading="lazy" src="' + esc(p) + '" alt="' + esc(g[0].title || "") + ' 포스터"></a>'
+      var f = g[0], p = f.poster, land = !p && f.photos && f.photos[0];
+      var big = f.wide || f.half; // 넓은 카드만 body(표)를 보여 줍니다.
+      return '<li class="pcard' + (g.length > 1 ? " multi" : "") + (f.wide ? " wide" : f.half ? " half" : "") + '">' +
+        (p ? '<a class="pimg" href="' + esc(p) + '" data-zoom><img loading="lazy" src="' + esc(p) + '" alt="' + esc(f.title || "") + ' 포스터"></a>'
+           : land ? '<a class="pimg land" href="' + esc(land) + '" data-zoom><img loading="lazy" src="' + esc(land) + '" alt="' + esc(f.title || "") + ' 현장 사진"></a>'
            : '<span class="pimg none"></span>') + '<div class="pitems">' +
         g.map(function (e) {
+          var ph = (e.photos || []).filter(function (x) { return x !== land; });
           return '<div class="pitem" id="' + esc(e.id) + '"><span class="t">' + titleOf(e) + "</span>" +
             (e.speaker ? '<span class="who">' + esc(e.speaker) + (e.affil ? " <i>" + esc(e.affil) + "</i>" : "") + "</span>" : "") +
             '<div class="meta">' + (e.video ? '<a class="chip vid" href="https://www.youtube.com/watch?v=' + esc(e.video) + '" target="_blank" rel="noopener">▶ 영상</a>' : "") +
-            (isUpcoming(e) ? '<span class="chip up">예정</span>' : "") + "<time>" + fmtDate(e) + "</time></div></div>";
+            (isUpcoming(e) ? '<span class="chip up">예정</span>' : "") + "<time>" + fmtDate(e) + "</time></div>" +
+            (big && e.body ? '<div class="prog">' + e.body.split(/(?=<h4>)/).map(function (b) {
+              return b.trim() ? "<div>" + b + "</div>" : "";
+            }).join("") + "</div>" : "") +
+            (ph.length ? '<div class="xphotos pphotos">' + ph.map(function (x) {
+              return '<a href="' + esc(x) + '" data-zoom><img loading="lazy" src="' + esc(x) + '" alt="' + esc(e.speaker || "") + ' 현장 사진"></a>';
+            }).join("") + "</div>" : "") + "</div>";
         }).join("") + "</div></li>";
     }).join("") + "</ul>";
   }
