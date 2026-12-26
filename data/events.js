@@ -183,47 +183,16 @@ window.EVENTS = [
       </table>` },
   { id: "pf-2026f", cat: "research", series: "포스터페어", tag: "포스터페어", no: "2026 2학기",
     date: "2026-12-11", time: "11:30–15:30", title: "2026 2학기 사회학과 × 정치외교학과 대학원 공동 포스터페어",
-    venue: "장소 추후 공지", mode: "대면",
-    poster: "assets/img/posterfair_2026f.jpg", wide: true, count: 26,
+    venue: "중앙광장 지하 CCL 이벤트홀", mode: "대면",
+    poster: "assets/img/posterfair_2026f_program.jpg", wide: true, count: 26,
+    photos: ["assets/img/posterfair_2026f_awards.jpg"],
     summary: "사회학과와 정치외교학과 대학원이 함께 연 포스터페어. 2개 세션, 26편 발표. 최우수 2팀, 우수 2팀 시상.",
     body: `
       <table class="aw">
-        <tr><td>최우수상</td><td><b>이다민</b> (정치외교학과) — Political Connection and Firm Nationality in Climate Rulemaking</td></tr>
-        <tr><td>최우수상</td><td><b>정윤석</b> (사회학과) — Does Ideology Shape How We Talk About the Poor? Evidence from Domain-Adapted Masked Language Models</td></tr>
-        <tr><td>우수상</td><td><b>최유나</b> (정치외교학과) — 파병 기회는 사라져도 파병 의사는 지속되는가? MINUSMA 철수를 통해 본 UN 평화유지활동 병력공여국의 후속 행동</td></tr>
-        <tr><td>우수상</td><td><b>박상열</b> (사회학과) — 대졸 청년의 초기 임금과 공간 불평등의 관계: 고등교육 지역의 매개효과와 부모 소득의 조절효과를 중심으로</td></tr>
-      </table>
-      <h4>Session A</h4>
-      <table>
-        <tr><td>채승병 · 정치외교</td><td>Does Contact within Cross-Party Groups Foster Legislative Cooperation? Evidence from South Korea's Parliamentary Research Groups</td></tr>
-        <tr><td>정준수 · 사회</td><td>누가 어떻게 국회의원이 되는가? : 민주화 이전 한국 국회의원 충원과정을 중심으로</td></tr>
-        <tr><td>정종락 · 정치외교</td><td>A Funeral Without End: The Political Legacy of May 18 Democratization Movement in South Korea</td></tr>
-        <tr><td>최락헌 · 정치외교</td><td>From Pyongyang to the Ballot Box: Church Legacies and Far-Right Voting in South Korea</td></tr>
-        <tr><td>정효은 · 정치외교</td><td>재난과 회고적 투표: 2022년 대형산불과 지방선거를 중심으로</td></tr>
-        <tr><td>YU CHENGZHI · 정치외교</td><td>Rally, Polarization, or Fragmentation? Voting in Taiwan after the 2022 Citrus Import Suspension</td></tr>
-        <tr><td>추예빈 · 정치외교</td><td>Does Universal Welfare Policy Encourage Political Participation? Evidence from Youth Income Support in South Korea</td></tr>
-        <tr><td>홍채영 · 정치외교</td><td>1033프로그램과 시위</td></tr>
-        <tr><td>정명교 · 정치외교</td><td>Do Coup Threats Accelerate Deforestation? Ruler Insecurity and Forest Loss in Non-Democracies</td></tr>
-        <tr><td>여지민 · 사회</td><td>묻지마 범죄 해석의 배치와 판단기능: 강남역·서현역·신림역 사건의 형사사법적 판단 비교</td></tr>
-        <tr><td>정인성 · 사회</td><td>Flattening Political Talk? Measuring Political Issue Alignment with Word Embeddings</td></tr>
-        <tr><td>정윤석 · 사회</td><td>Does Ideology Shape How We Talk About the Poor? Evidence from Domain-Adapted Masked Language Models</td></tr>
-        <tr><td>이수빈 · 사회</td><td>포용적 예술 경험을 통한 사회적 소수자에 대한 인식 변화: 포용적 예술 참여자에 대한 심층면접을 중심으로</td></tr>
-        <tr><td>장혁가 · 사회</td><td>국제 대학원생의 학술 글쓰기에서 GenAI 활용의 정당성 경계 형성 연구</td></tr>
-      </table>
-      <h4>Session B</h4>
-      <table>
-        <tr><td>이채민 · 정치외교</td><td>중국의 핵심광물 금융과 투자대상국의 대중국 외교: 콩고민주공화국과 인도네시아 비교 연구</td></tr>
-        <tr><td>고은별 · 정치외교</td><td>Beyond the Target: Economic Coercion and Greenfield Investment in Non-Targeted Sectors</td></tr>
-        <tr><td>이화경 · 정치외교</td><td>Does Preferential Treatment Increase Defense Trade? Evidence from the 2024 AUKUS ITAR Exemption</td></tr>
-        <tr><td>이다민 · 정치외교</td><td>Political Connection and Firm Nationality in Climate Rulemaking</td></tr>
-        <tr><td>이종호 · 정치외교</td><td>외부 안보 위협의 증가는 국가의 국방비 지출 구조에 어떠한 영향을 미치는가?</td></tr>
-        <tr><td>최유나 · 정치외교</td><td>파병 기회는 사라져도 파병 의사는 지속되는가? MINUSMA 철수를 통해 본 UN 평화유지활동 병력공여국의 후속 행동</td></tr>
-        <tr><td>신의진 · 정치외교</td><td>When Institutions Bind: Land Titling, Climate Shocks, and Land Conflict in Sub-Saharan Africa</td></tr>
-        <tr><td>박상열 · 사회</td><td>대졸 청년의 초기 임금과 공간 불평등의 관계: 고등교육 지역의 매개효과와 부모 소득의 조절효과를 중심으로</td></tr>
-        <tr><td>김경주 · 사회</td><td>노인의 사회참여 유형과 사기피해 경험의 관련성: 2023년 노인실태조사 분석</td></tr>
-        <tr><td>정선윤 · 사회</td><td>결혼과 출산의 분리</td></tr>
-        <tr><td>이의연 · 사회</td><td>청소년의 또래괴롭힘 방어행동과 이후 우울에 관한 종단연구: 긍정적 또래관계의 조절효과</td></tr>
-        <tr><td>박정효, 안소로지 · 사회</td><td>청년의 식사 실천과 사회적 관계의 조정: 서울 거주 경험을 중심으로</td></tr>
+        <tr><td>최우수상</td><td><b>이다민</b> (정치외교학과)<br>Political Connection and Firm Nationality in Climate Rulemaking</td></tr>
+        <tr><td>최우수상</td><td><b>정윤석</b> (사회학과)<br>Does Ideology Shape How We Talk About the Poor? Evidence from Domain-Adapted Masked Language Models</td></tr>
+        <tr><td>우수상</td><td><b>최유나</b> (정치외교학과)<br>파병 기회는 사라져도 파병 의사는 지속되는가? MINUSMA 철수를 통해 본 UN 평화유지활동 병력공여국의 후속 행동</td></tr>
+        <tr><td>우수상</td><td><b>박상열</b> (사회학과)<br>대졸 청년의 초기 임금과 공간 불평등의 관계: 고등교육 지역의 매개효과와 부모 소득의 조절효과를 중심으로</td></tr>
       </table>` },
 
   // ───────── 학회 대학원생 패널 ─────────
@@ -233,10 +202,10 @@ window.EVENTS = [
     photos: ["assets/img/research_panel_kais_2026.jpg"],
     body: `
       <table>
+        <tr><td>사회·토론</td><td>사회 고지영 (고려대) · 토론 최슬아 (숭실대), 김민정 (인하대)</td></tr>
         <tr><td>이윤정, 이도안</td><td>Climate Naming and Shaming and Domestic Public Opinion: Experimental Evidence from South Korea</td></tr>
         <tr><td>고영민, 우승지</td><td>Everlasting Antipathy? Managing South Korean Public Perceptions of China</td></tr>
         <tr><td>김지영, 정찬</td><td>Nationalism or Patriotism? The Guochao Phenomenon in China</td></tr>
-        <tr><td>사회·토론</td><td>사회 고지영 (고려대) · 토론 최슬아 (숭실대), 김민정 (인하대)</td></tr>
       </table>` },
   { id: "panel-kpsa-2026", cat: "research", series: "학회 대학원생 패널", tag: "학회 패널", no: "한국정치학회", half: true,
     date: "2026-12-12", time: "09:20–11:00", title: "한국정치학회 연례학술회의: 외부 충격과 제도의 정치 — 기후·제재 충격 하의 갈등과 정권 안정",
@@ -244,10 +213,10 @@ window.EVENTS = [
     photos: ["assets/img/research_panel_kpsa_2026.jpg"],
     body: `
       <table>
+        <tr><td>사회·토론</td><td>사회 지병근 (조선대) · 토론 진활민 (전남대), 김택빈 (국방대), 지병근 (조선대)</td></tr>
         <tr><td>신의진</td><td>When Institutions Bind: Land Titling, Climate Shocks, and Land Conflict in Sub-Saharan Africa</td></tr>
         <tr><td>Koroleva Anastasiia</td><td>Elite Management under Sanctions in Putin's Russia</td></tr>
         <tr><td>정효은</td><td>재난과 회고적 투표: 2022년 대형산불과 지방선거를 중심으로</td></tr>
-        <tr><td>사회·토론</td><td>사회 지병근 (조선대) · 토론 진활민 (전남대), 김택빈 (국방대), 지병근 (조선대)</td></tr>
       </table>` },
   { id: "hbl-2026-01", cat: "research", series: "Half-baked Lunch Workshop", tag: "워크숍", no: "1회",
     date: "2026-05-15", time: "12:30", title: "Half-baked Lunch Workshop 1회",

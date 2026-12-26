@@ -186,19 +186,19 @@
   }
   var gEl = document.querySelector("[data-groups]");
   if (gEl) {
-    // 묶음마다 다가오는 행사를 먼저, 나머지는 최근 행사로 채워 3건씩 보여 줍니다.
+    // 묶음마다 다가오는 행사를 먼저, 나머지는 최근 행사로 채워 4건씩 보여 줍니다.
     gEl.innerHTML = GROUPS.map(function (g, i) {
       var mine = events.filter(function (e) { return CAT[e.cat] === i; });
       var pick = mine.filter(isUpcoming).sort(asc)
-        .concat(mine.filter(function (e) { return !isUpcoming(e); }).sort(desc)).slice(0, 3)
-        .sort(desc); // 고른 세 개는 가장 먼 날짜가 맨 위에 오게 보여 줍니다.
+        .concat(mine.filter(function (e) { return !isUpcoming(e); }).sort(desc)).slice(0, 4)
+        .sort(desc); // 고른 네 개는 가장 먼 날짜가 맨 위에 오게 보여 줍니다.
       return '<div class="gcol"><a class="gh" href="' + g[0] + '"><b>' + g[1] + "</b><i>→</i></a><ul>" +
         pick.map(function (e) {
           var t = e.title ? esc(e.title.replace(/(?::| —) .+$/, "")) : esc(e.speaker || e.series.split(" · ")[0]);
           if (e.headline) t = esc(e.partner + " " + e.headline);
           else if (e.partner && e.partner.indexOf("KU") === 0) t = esc(e.partner) + " " + t;
           if (e.tag) t = "<i>[" + esc(e.tag) + "]</i> " + t;
-          return '<li><a href="' + g[0] + "#" + esc(e.id) + '" title="' + esc(e.title || "") + '"><b>' + t + "</b><span>" +
+          return '<li><a href="' + g[0] + "#" + esc(e.id) + '" title="' + esc(e.title || "") + '"><div class="gt"><b>' + t + "</b>" + (e.speaker ? "<small>(" + esc(e.speaker) + ")</small>" : "") + "</div><span>" +
             (isUpcoming(e) ? "<em>예정</em>" : "") + fmtDate(e) + "</span></a></li>";
         }).join("") + "</ul></div>";
     }).join("");
