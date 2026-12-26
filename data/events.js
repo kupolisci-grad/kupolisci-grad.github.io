@@ -148,7 +148,7 @@ window.EVENTS = [
     date: "2026-06-12", time: "14:00–16:25", title: "2026 1학기 정치외교학과 대학원 포스터페어",
     venue: "상남정경관 619호", mode: "대면", count: 22,
     poster: "assets/img/posterfair_2026s_program.jpg", wide: true,
-    photos: ["assets/img/posterfair_2026s_awards.jpg", "assets/img/posterfair_2026s_photo1.jpg", "assets/img/posterfair_2026s_photo2.jpg"],
+    photos: ["assets/img/posterfair_2026s_photo1.jpg", "assets/img/posterfair_2026s_photo2.jpg"],
     summary: "대학원생이 진행 중인 연구를 포스터로 발표하고 교수진·동료의 피드백을 받는 자리. 3개 세션, 22편 발표.",
     body: `
       <table class="aw">
