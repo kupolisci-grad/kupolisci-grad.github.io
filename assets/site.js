@@ -103,7 +103,7 @@
            : '<span class="pimg none"></span>') + '<div class="pitems">' +
         g.map(function (e) {
           var ph = (e.photos || []).filter(function (x) { return x !== land; });
-          return '<div class="pitem" id="' + esc(e.id) + '"><span class="t">' + titleOf(e) + "</span>" +
+          return '<div class="pitem' + (f.wide && ph.length && !e.body ? " ph" : "") + '" id="' + esc(e.id) + '"><span class="t">' + titleOf(e) + "</span>" +
             (e.speaker ? '<span class="who">' + esc(e.speaker) + (e.affil ? " <i>" + esc(e.affil) + "</i>" : "") + "</span>" : "") +
             '<div class="meta">' + (e.video ? '<a class="chip vid" href="https://www.youtube.com/watch?v=' + esc(e.video) + '" target="_blank" rel="noopener">▶ 영상</a>' : "") +
             (isUpcoming(e) ? '<span class="chip up">예정</span>' : "") + "<time>" + fmtDate(e) + "</time></div>" +

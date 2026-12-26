@@ -138,7 +138,14 @@ a.ximg:hover { box-shadow: 0 6px 20px rgba(0, 0, 0, .18); }
 .xphotos a:only-child { grid-column: 1 / -1; }
 .xphotos img { width: 100%; height: 100%; object-fit: cover; }
 .pphotos { margin-top: 10px; }
-.pcard.wide .pphotos { margin-top: 16px; max-width: 440px; }
+.pcard.wide .pphotos { margin-top: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pcard.wide .pphotos a:only-child { grid-column: auto; }
+/* 표가 없는 넓은 카드: 포스터 바로 오른쪽에 현장 사진을 크게, 글은 그 옆에 둡니다. */
+.pcard.wide .pitem.ph { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; gap: 0 28px; }
+.pcard.wide .pitem.ph > * { grid-column: 2; }
+.pcard.wide .pitem.ph .pphotos { grid-column: 1; grid-row: 1 / -1; margin-top: 0; grid-template-columns: 1fr; }
+.pcard.wide .pitem.ph .pphotos a:only-child { grid-column: 1 / -1; }
+@media (max-width: 640px) { .pcard.wide .pitem.ph { display: block; } .pcard.wide .pitem.ph .pphotos { margin-top: 12px; } .pcard.wide .pphotos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .xcard.wide { grid-column: 1 / -1; grid-template-columns: 18% minmax(0, 1fr) 46%; }
 .xbig { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; overflow: hidden; cursor: pointer; }
 .xbig img { width: 100%; height: 100%; object-fit: cover; }

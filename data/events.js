@@ -147,39 +147,12 @@ window.EVENTS = [
   { id: "pf-2026s", cat: "research", series: "포스터페어", tag: "포스터페어", no: "2026 1학기",
     date: "2026-06-12", time: "14:00–16:25", title: "2026 1학기 정치외교학과 대학원 포스터페어",
     venue: "상남정경관 619호", mode: "대면", count: 22,
-    poster: "assets/img/posterfair_2026s_program.jpg",
+    poster: "assets/img/posterfair_2026s_program.jpg", wide: true,
+    photos: ["assets/img/posterfair_2026s_awards.jpg", "assets/img/posterfair_2026s_photo1.jpg", "assets/img/posterfair_2026s_photo2.jpg"],
     summary: "대학원생이 진행 중인 연구를 포스터로 발표하고 교수진·동료의 피드백을 받는 자리. 3개 세션, 22편 발표.",
     body: `
-      <h4>Session 1</h4>
-      <table>
-        <tr><td>YU CHENGZHI</td><td>권위주의 국가 LLM의 정치적 편향 분석</td></tr>
-        <tr><td>고영민</td><td>Nationalism and AI Policy Adoption</td></tr>
-        <tr><td>김서현</td><td>Persona AI and Perspective-giving Effect</td></tr>
-        <tr><td>김태정</td><td>권위주의 하에서의 비폭력저항운동 프레이밍</td></tr>
-        <tr><td>박창은</td><td>국가 간 AI 통제 레짐 선호와 안보 딜레마</td></tr>
-        <tr><td>정의서</td><td>Who Should Pay for AI? Job Replacement Threat and the Politics of Burden Allocation</td></tr>
-        <tr><td>정종락</td><td>KoDEBATE: A Korean-Specialized Language Model for Political Science</td></tr>
-        <tr><td>홍채영</td><td>중국의 대외 AI 거버넌스 담론의 형성과 변화</td></tr>
-      </table>
-      <h4>Session 2</h4>
-      <table>
-        <tr><td>김동욱</td><td>Out of Tune in an Authoritarian Legislature: Ruling Party–Opposition Rhetorical Divergence in Pre-Yushin South Korea</td></tr>
-        <tr><td>김수민</td><td>Political Discourse Framing Divergence in South Korea (2004–2022)</td></tr>
-        <tr><td>이승은</td><td>청원 데이터 분석</td></tr>
-        <tr><td>이시욱, 이주혁</td><td>When Positivity Bias Fails: Judicial Consensus, Partisan Criticism, and the Boundaries of Constitutional Court Legitimacy in South Korea</td></tr>
-        <tr><td>이은수</td><td>일본의 지역구 승계형 정치 세습은 선거 민주주의를 유의미하게 약화시키는가?</td></tr>
-        <tr><td>이준호</td><td>정치 담론은 왜 적대적으로 들리는가: 정서적 양극화 인식의 담론적 조건</td></tr>
-        <tr><td>최유나</td><td>대통령 SNS 담화는 제도적 지위와 국회 구도에 따라 달라지는가?</td></tr>
-      </table>
-      <h4>Session 3</h4>
-      <table>
-        <tr><td>고은별</td><td>When Do Target States Resist? Sectoral Concentration and Official Discourse under Chinese Economic Coercion</td></tr>
-        <tr><td>YU CHENGZHI, 고영민</td><td>Everlasting Hatred? Improving Mutual Attitudes between the South Korean and Chinese Publics: Evidence from Survey Experiment</td></tr>
-        <tr><td>이채민</td><td>China's Outward FDI toward Strategic Mineral-Holding Countries</td></tr>
-        <tr><td>이윤정, 이도안</td><td>Climate Naming and Shaming and Domestic Public Opinion: Experimental Evidence from South Korea</td></tr>
-        <tr><td>이도안, 이윤정</td><td>Trade Impact of Foreign Environmental Policy and Public Support for Domestic Environmental Regulation</td></tr>
-        <tr><td>이화경</td><td>Patron Threat Language and Threat Credibility in Asymmetric Alliances</td></tr>
-        <tr><td>원우형, 이다민, 이화경</td><td>Boundary-Making and Hierarchical Inclusion: Naturalization Regimes in South Korea and Taiwan</td></tr>
+      <table class="aw">
+        <tr><td>우수발표</td><td><b>정의서</b> (정치외교학과)<br>Who Should Pay for AI? Job Replacement Threat and the Politics of Burden Allocation</td></tr>
       </table>` },
   { id: "pf-2026f", cat: "research", series: "포스터페어", tag: "포스터페어", no: "2026 2학기",
     date: "2026-12-11", time: "11:30–15:30", title: "2026 2학기 사회학과 × 정치외교학과 대학원 공동 포스터페어",
@@ -350,7 +323,7 @@ window.EVENTS = [
   { id: "compass-2026-03", cat: "career", series: "Scholar's Compass · 연구자의 길에서 방향을 잡아가는 이야기", tag: "Scholar's Compass", no: "Emerging",
     date: "2026-12-17", time: "15:00–16:00", title: "Emerging Scholar's Compass",
     speaker: "하헌욱", affil: "University of Texas at Dallas 정치학·공공정책", venue: "상남정경관 326호", mode: "대면",
-    poster: "assets/img/career_compass_2026_12_ha.jpg",
+    poster: "assets/img/career_compass_2026_12_ha.jpg", wide: true,
     photos: ["assets/img/career_compass_2026_12_ha_photo1.jpg"],
     summary: "연구자로 성장한 과정, 미국·아시아 학계 잡마켓 경험, 연구 질문 발굴과 논문 작성, 불확실성 속에서 연구 생활을 지속하는 방법을 발표자료 없이 대화형으로 나눈 자리." },
   { id: "career-table-01", cat: "career", series: "Career Table · AI 대전환 시대 사회과학자의 길을 묻다", tag: "커리어 테이블", no: "Talk 01",
