@@ -141,7 +141,7 @@ a.ximg:hover { box-shadow: 0 6px 20px rgba(0, 0, 0, .18); }
 .pcard.wide .pphotos { margin-top: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pcard.wide .pphotos a:only-child { grid-column: auto; }
 /* 표가 없는 넓은 카드: 포스터 바로 오른쪽에 현장 사진을 크게, 글은 그 옆에 둡니다. */
-.pcard.wide .pitem.ph { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; gap: 0 28px; }
+.pcard.wide .pitem.ph { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; gap: 0 28px; }
 .pcard.wide .pitem.ph > * { grid-column: 2; }
 .pcard.wide .pitem.ph .pphotos { grid-column: 1; grid-row: 1 / -1; margin-top: 0; grid-template-columns: 1fr; }
 .pcard.wide .pitem.ph .pphotos a:only-child { grid-column: 1 / -1; }
